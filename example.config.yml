@@ -1,0 +1,17 @@
+boards:
+  TEST1:
+    projectKey: TEST1
+    pwd: ~/.config/.jira/.TEST1.config.yml
+    issueType: Task
+    status:
+      - To Do
+      - In Progress
+      - Done
+  TEST2:
+    projectKey: TEST2
+    pwd: ~/.config/.jira/.TEST2.config.yml
+    issueType: Task
+    status:
+      - To Do
+      - In Progress
+      - Done
